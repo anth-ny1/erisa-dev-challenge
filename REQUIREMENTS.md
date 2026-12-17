@@ -33,7 +33,7 @@ Systems:
     - by payer OR by hospital (both views available)
 
 How:
-    - DB will be a local Postgres SQL database
+    - DB will be a local SQLite database
     - React (Typescript) frontend
     - FastAPI (Python) backend
     - Hosted locally on a docker image
